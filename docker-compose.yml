@@ -1,0 +1,7 @@
+
+services:
+  healthcare-reporting:
+    build: .
+    container_name: healthcare-reporting
+    stdin_open: true
+    tty: true
